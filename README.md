@@ -1,1 +1,0 @@
-# eraykarakasli.github.io
